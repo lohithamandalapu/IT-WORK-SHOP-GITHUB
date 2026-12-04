@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Software Website</title>
+</head>
+<body bgcolor="lightblue">
+
+    <h1 align="center">WELCOME TO MY SOFTWARE COMPANY</h1>
+    <hr>
+
+    <h2>About Us</h2>
+    <p>We develop websites, applications and software.</p>
+
+    <h2>Our Services</h2>
+    <ul>
+        <li>Web Development</li>
+        <li>Software Development</li>
+        <li>Mobile Applications</li>
+        <li>Artificial Intelligence</li>
+    </ul>
+
+    <h2>Contact Us</h2>
+    <p>Email: mycompany@gmail.com</p>
+    <p>Phone: 9876543210</p>
+
+    <hr>
+    <h3 align="center">Thank You for Visiting!</h3>
+
+</body>
+</html>
