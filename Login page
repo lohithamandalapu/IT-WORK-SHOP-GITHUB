@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+
+<body style="background-color: lightblue;">
+
+    <center>
+        <h1>LOGIN PAGE</h1>
+
+        <form>
+            <label>Username:</label><br><br>
+            <input type="text" placeholder="Enter Username" required>
+            <br><br>
+
+            <label>Password:</label><br><br>
+            <input type="password" placeholder="Enter Password" required>
+            <br><br>
+
+            <input type="submit" value="Login">
+            <input type="reset" value="Reset">
+        </form>
+
+        <p>Don't have an account?</p>
+        <a href="#">Sign Up</a>
+
+    </center>
+
+</body>
+</html>
