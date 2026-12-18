@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Software</title>
+</head>
+<body>
+
+    <h1>SOFTWARE</h1>
+
+    <h2>What is Software?</h2>
+    <p>
+        Software is a collection of programs
+        that instructs a computer to perform tasks.
+    </p>
+
+    <h2>Types of Software</h2>
+
+    <h3>1. System Software</h3>
+    <p>
+        System software manages computer hardware
+        and provides a platform for applications.
+    </p>
+    <p>Examples: Windows, Linux, Android.</p>
+
+    <h3>2. Application Software</h3>
+    <p>
+        Application software helps users perform
+        specific tasks.
+    </p>
+    <p>Examples: MS Word, Excel, Paint.</p>
+
+    <h2>Uses of Software</h2>
+    <ol>
+        <li>Education</li>
+        <li>Business</li>
+        <li>Communication</li>
+        <li>Entertainment</li>
+    </ol>
+
+</body>
+</html>
